@@ -1,8 +1,6 @@
 <?php
 namespace Omnipay\Mercanet\Message;
 
-use Omnipay\Mercanet\Message\AbstractRequest;
-
 /**
  * Mercanet Authorize Request
  */

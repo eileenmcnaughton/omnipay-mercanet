@@ -1,8 +1,6 @@
 <?php
 namespace Omnipay\Mercanet\Message;
 
-use Guzzle\Http\ClientInterface;
-
 /**
  * Sample Complete Authorize Response
  * The complete authorize action involves interpreting the an asynchronous response.
