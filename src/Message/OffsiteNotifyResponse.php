@@ -14,6 +14,16 @@ class OffsiteNotifyResponse implements \Omnipay\Common\Message\NotificationInter
 
     use OffsiteNotificationTrait;
 
+    /**
+     * @var \Omnipay\Common\Message\RequestInterface
+     */
+    protected $request;
+
+    /**
+     * @var array
+     */
+    protected $data;
+
     public function __construct(RequestInterface $request, $data)
     {
         $this->request = $request;
